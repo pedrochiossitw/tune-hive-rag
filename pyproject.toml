@@ -1,0 +1,26 @@
+[project]
+name = "tune-hive-rag"
+version = "0.1.0"
+description = "A chat application powered by an LLM for retrieving and providing information to the user about a fictional company named Tune Hive"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4",
+    "black",
+    "tiktoken",
+    "openai",
+    "unstructured",
+    "nltk",
+    "jinja2",
+    "uvicorn",
+    "tqdm",
+    "isort",
+    "pillow",
+    "certifi",
+    "langchain-chroma>=0.1.2",
+    "python-dotenv",
+    "langsmith",
+    "langchain",
+    "langchain-openai",
+    "chromadb"
+]
