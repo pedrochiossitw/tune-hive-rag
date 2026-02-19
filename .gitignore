@@ -119,4 +119,4 @@ langchain-docs/
 .DS_Store
 .chroma_db/
 
-.docs/
+.idea/
